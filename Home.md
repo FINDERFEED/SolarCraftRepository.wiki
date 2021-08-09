@@ -45,4 +45,10 @@ Currently nothing mysterious here, just crafts and commands guides.
 
 5)Book and other
 
-![](https://i.imgur.com/MID4f1s.png)  ![](https://i.imgur.com/xdDq1ab.png)  ![](https://i.imgur.com/jA1o7Ty.png)  ![Energy meter](https://i.imgur.com/7f7HAKd.png)
+![](https://i.imgur.com/MID4f1s.png)  ![](https://i.imgur.com/xdDq1ab.png)  ![](https://i.imgur.com/jA1o7Ty.png)  ![Energy meter](https://i.imgur.com/7f7HAKd.png)  ![](https://i.imgur.com/RfEhyy4.png)  
+
+6) Currently unreleased crafts 
+
+![](https://i.imgur.com/8Vf0a3A.png)  ![](https://i.imgur.com/f7agjfF.png)  ![](https://i.imgur.com/mfNEQ2v.png)
+
+![](https://i.imgur.com/qd1Xbly.png)  ![](https://i.imgur.com/RpjTEIC.png)  ![](https://i.imgur.com/RyAhVkw.png)
