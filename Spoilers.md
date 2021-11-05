@@ -1,4 +1,4 @@
-# How to unlock progressions.
+# How to unlock progressions(OUTDATED, I am too tired right now xD).
 
 `The Nether -`
 Enter Nether dimension
