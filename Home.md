@@ -23,32 +23,19 @@ Currently nothing mysterious here, just crafts and commands guides.
 `/solarcraft unlock <code>` - use to unlock a progression. Use the first command to get the codes.
 
 # Crafting recipes:
-1)Runic table
+1)Runic table (its runic tree planks and logs)
 
 ![](https://i.imgur.com/T14jfhT.png)
 
-
-2)Stones
-
-![](https://i.imgur.com/Y9h24zV.png)  ![](https://i.imgur.com/5NthW7Z.png)  ![](https://i.imgur.com/ygQe0tL.png)  ![](https://i.imgur.com/tkHtZON.png)
-
-![](https://i.imgur.com/CMBqOTW.png)
-
-3)Solar forge
-
-![](https://i.imgur.com/3zRH8VP.png)
-
-
-4)Infuser and stands
-
-![](https://i.imgur.com/PLwTL05.png)  ![](https://i.imgur.com/dultzws.png)
-
-5)Book and other
+2)Book and other
 
 ![](https://i.imgur.com/MID4f1s.png)  ![](https://i.imgur.com/xdDq1ab.png)  ![](https://i.imgur.com/jA1o7Ty.png)  ![Energy meter](https://i.imgur.com/7f7HAKd.png)  ![](https://i.imgur.com/RfEhyy4.png)  
-![](https://i.imgur.com/8Vf0a3A.png)  ![](https://i.imgur.com/f7agjfF.png)  ![](https://i.imgur.com/mfNEQ2v.png)
-![](https://i.imgur.com/qd1Xbly.png)  ![](https://i.imgur.com/RpjTEIC.png)  ![](https://i.imgur.com/RyAhVkw.png)
 
-6)Just putting it here if i forget to add it(will be active in 1.9 update)
+3)Radiant land portal frame
 
 ![](https://i.imgur.com/JqcnBCs.png)
+
+4)Infusing crafting table
+
+![](https://i.imgur.com/OZfPNsz.png)
+
