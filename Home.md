@@ -1,4 +1,4 @@
-# **Welcome to the SolarCraft wiki!**
+# **Welcome to the SolarCraft wiki! (OUTDATED)**
 
 Currently nothing mysterious here, just crafts and commands guides.
 
