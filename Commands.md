@@ -1,6 +1,3 @@
-# **Welcome to the SolarCraft wiki! (OUTDATED)**
-
-Currently nothing mysterious here, just crafts and commands guides.
 
 # Commands - 
 
@@ -22,20 +19,4 @@ Currently nothing mysterious here, just crafts and commands guides.
 
 `/solarcraft unlock <code>` - use to unlock a progression. Use the first command to get the codes.
 
-# Crafting recipes:
-1)Runic table (its runic tree planks and logs)
-
-![](https://i.imgur.com/T14jfhT.png)
-
-2)Book and other
-
-![](https://i.imgur.com/MID4f1s.png)  ![](https://i.imgur.com/xdDq1ab.png)  ![](https://i.imgur.com/jA1o7Ty.png)  ![Energy meter](https://i.imgur.com/7f7HAKd.png)  ![](https://i.imgur.com/RfEhyy4.png)  
-
-3)Radiant land portal frame
-
-![](https://i.imgur.com/JqcnBCs.png)
-
-4)Infusing crafting table
-
-![](https://i.imgur.com/OZfPNsz.png)
 
