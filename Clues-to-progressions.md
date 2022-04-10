@@ -4,7 +4,7 @@
 
 `Incinerated forest` - currently just mine a diamond block (someday i will add terrablender)
 
-`A strange place` - seek for something in desert.
+`A strange place` - seek for a dungeon in desert.
 
 `Mystic altar` - a structure in plains-type biomes.
 
