@@ -34,7 +34,7 @@ Runic table is your main tool to decrypt fragments. To craft it you will need to
 
 ![image](https://user-images.githubusercontent.com/75111661/163159735-b83701f7-97fb-444d-933d-0215469bddc0.png)
 
-Then, after you have crafted the table and unlocked runes you can start decrypting the fragments. Runic table has 8 slots for runes and one slot for an encrypted fragment. 
+Then, after you have crafted the table and unlocked runes you can start decrypting the fragments. Runic table has 8 slots for runes and one slot for an encrypted fragment. Encrypted fragments can be found in some vanilla/solarcraft dungeons.
 
 ## Decrypting a fragment
 
