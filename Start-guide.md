@@ -1,5 +1,5 @@
 # How to begin
-First of all you will need to craft a solar lexicon book and runic table (look for recipes in JEI).
+To begin you will need to craft a solar lexicon book and runic table (look for recipes in JEI).
 
 Lexicon has multiple pages.
 # Lexicon
