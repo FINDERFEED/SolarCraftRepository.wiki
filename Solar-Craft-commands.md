@@ -18,7 +18,7 @@
 
 `revoke <progression_id>` - revokes a progression from a player.
 
-`unlock` - gives a progression to a player.
+`unlock <progression_id>` - gives a progression to a player.
 
 }
 
