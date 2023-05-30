@@ -142,7 +142,7 @@ The source of empty crystals. Can be found everywhere below y = 100.
 
 ### Ender Cracks
 
-Can be seen only after completing a certain progression. Can be found everywhere in the end.
+Can be seen only after completing a certain progression. Can be found everywhere in the end. Source of Enderite Essence.
 
 ![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/0c29aadf-c5f3-460b-8308-4b0855fa714d)
 
