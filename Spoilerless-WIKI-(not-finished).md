@@ -45,3 +45,73 @@ A block that is used to charge items that require runic energy. Put the item you
 A special block that will make your life easier. What does it do is a spoiler though so i won't tell its functionality but it will certainly lower the amount of meters to run. Runic energy drain can be turned on and off via solar wand.
 ![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/ce2125e6-5d5b-46d7-88fb-350d508e8a5f)
 
+# Environment
+
+Some of the mod's vegetation and dungeons.
+
+## Vegetation
+
+## Runic Tree
+
+The source of materials for the runic table! Can be found in plains. Its pretty rare!
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/a7285457-dc45-4f98-8aa0-1f4373f8db23)
+
+### Sun-Flower
+
+The source of energy dust. Can be found in deserts.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/0cb29d2e-9207-4f98-abb3-5b6529f3c89a)
+
+
+### Void Lily
+A flower found in plains. Is the source of void dust.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/54db9374-529e-4681-b244-1f39efcb79fd)
+
+## Dungeons and bulidings
+
+### Runic Energy Pylons
+Can be found everywhere in the overworld. Every pylon has their own energy type. You will need them in the future so live as close to all of them as possible! Otherwise you will need to spend a lot of resources! I warned you!
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/59e8d8c5-4865-4627-a7a8-7eeee7e9f3c8)
+
+
+### Ruins
+An easy way to get fragments. Can be found in plains.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/88f3afd5-d195-4594-a510-e8e4df646718)
+
+### Desert Dungeon
+
+One of the dungeons. You may find fragments and some resources there. Or not only them? Hehehe...
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/c7e524b6-7aeb-462e-8d80-fff1f9ff09c5)
+
+
+### Magician tower
+
+A strange man who lives in a mountains...
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/ace79f3d-286f-43bf-84b8-7444a3eec152)
+
+### Savanna dungeon
+
+Don't you see this little treasure chest? Come on, open it!
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/74a3a894-64d2-4018-8039-65e626f5b251)
+
+### A giant vault
+
+Contains some kind of artifact. Can be found in plains.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/e9f81d05-9ee4-49cd-ac85-0056b05a58fa)
+
+
+### Ancient Altar
+
+Hmm what does it do...I won't tell you, its a spoilerless wiki!
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/4aa2478a-e1c7-46b7-913f-1cd57906948a)
+
+
