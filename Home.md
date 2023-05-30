@@ -1,3 +1,3 @@
 Welcome to the SolarCraftRepository wiki!
 
-### UNDER CONSTRUCTION
+### Some of the wiki pages now available!
