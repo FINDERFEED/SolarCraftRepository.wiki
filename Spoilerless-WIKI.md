@@ -153,3 +153,5 @@ Stones, used in mod's structures.
 
 ![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/5e5d8d63-2294-47a3-a1e6-52b7bbe2e048)
 
+
+If you think i need to add something - tell me!
