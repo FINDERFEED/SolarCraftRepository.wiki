@@ -18,9 +18,30 @@ Once you have acquired Runic Table, some encrypted Ancient Fragments and every R
 ![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/396ea99a-cf86-4b85-8e7a-631bc41369dc)
 
 # Some blocks and items use tutorial
+
+### Solar Wand
+One of the main tools in a mod. Has various modes that can be changed via a hotkey in settings. Read all of their descriptions!
+
+### Runic Energy Repeater
+Can be used to transfer runic energy to its users (For example here i have a runic energy charger as a receiver). Place a block below and it will determine which type of runic energy should the repeater transfer. There is also a multirune block that will make repeater transfer every type of runic energy.
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/5a245efe-f93c-4428-b444-5c0345eedcca)
+
+### Infusing Crafting Table
+One of the starter mod crafting tables. Place the items inside and then click with the solar wand to start the crafting process.
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/513e00e6-456e-47ff-83f2-4f3fdeac4d15)
+
+
 ### Infuser
 Infuser requires structure to function. Each recipe has a tier and requires a corresponding structure, if it doesnt require runic and solar energy - 1 tier structure, requires runic energy but not solar energy - 2 tier, requires solar energy - 3 tier. Recipe should be placed while looking at north, otherwise craft won't start.
 
 ### Solar Lens
-Another crafting station. Drop items below it and the time is day and lens doesn't have block above it - craft process will start. Excessive items will be destroyed!
+Another crafting station. Drop items below it and if the time is day and lens doesn't have block above it - craft process will start. Excessive items will be destroyed!
+
+### Runic Energy Charger
+A block that is used to charge items that require runic energy. Put the item you want to charge in right slot and runes in the left slot. Runes will be converted to corresponding runic energy. Can also receive runic energy from pylons.
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/1741204c-bbdd-479b-ae92-de37aa73b29b)
+
+### Runic Energy Core
+A special block that will make your life easier. What does it do is a spoiler though so i won't tell its functionality but it will certainly lower the amount of meters to run. Runic energy drain can be turned on and off via solar wand.
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/ce2125e6-5d5b-46d7-88fb-350d508e8a5f)
 
