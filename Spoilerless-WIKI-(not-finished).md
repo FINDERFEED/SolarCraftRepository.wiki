@@ -51,7 +51,7 @@ Some of the mod's vegetation and dungeons.
 
 ## Vegetation
 
-## Runic Tree
+### Runic Tree
 
 The source of materials for the runic table! Can be found in plains. Its pretty rare!
 
@@ -114,4 +114,36 @@ Hmm what does it do...I won't tell you, its a spoilerless wiki!
 
 ![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/4aa2478a-e1c7-46b7-913f-1cd57906948a)
 
+# Ores and other
+
+### Lensing crystal ore
+
+Can be seen only after completing a certain progression. Found above y = 0.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/bb9f8752-f326-48ef-bfc8-eee4311760a3)
+
+### Solar Ore (Solarium Ore)
+
+Can be seen only after completing a certain progression. Found above y = 0.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/5812fffe-001c-4808-8e18-a302b4e9bf7a)
+
+### Blue gem ore
+
+Can be seen only after completing a certain progression. Found above y = 0.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/b7789df5-9bcd-46b5-8925-58c385f3b858)
+
+### Crystals
+
+The source of empty crystals. Can be found everywhere below y = 100.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/00f16d29-0778-45a9-b0b7-78bed368b0a1)
+
+
+### Magistone and solar stone
+
+Stones, used in mod's structures.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/5e5d8d63-2294-47a3-a1e6-52b7bbe2e048)
 
