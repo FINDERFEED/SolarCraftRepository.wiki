@@ -4,7 +4,7 @@
 
 `refresh` - removes all fragment data from player.
 
-`unlockall` - gives all fragment to from player.
+`unlockall` - gives all fragment to player.
 
 `revoke <player_target> <fragment_id>` - revokes a fragment from a specified player. All fragment id's can be found in AncientFragment.java class.
 
