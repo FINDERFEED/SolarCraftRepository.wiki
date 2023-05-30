@@ -140,6 +140,12 @@ The source of empty crystals. Can be found everywhere below y = 100.
 
 ![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/00f16d29-0778-45a9-b0b7-78bed368b0a1)
 
+### Ender Cracks
+
+Can be seen only after completing a certain progression. Can be found everywhere in the end.
+
+![image](https://github.com/FINDERFEED/SolarCraftRepository/assets/75111661/0c29aadf-c5f3-460b-8308-4b0855fa714d)
+
 
 ### Magistone and solar stone
 
